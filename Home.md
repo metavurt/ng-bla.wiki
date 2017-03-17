@@ -1,6 +1,6 @@
-#Roadmap
+##Roadmap
 
-### future expansions and iterations
+### Future Expansions and Iterations
 - integrate personal photos for profile image
 - goal tracking for each player
 - goal tracking for team (managed by team captain)
