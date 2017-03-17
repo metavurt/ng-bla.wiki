@@ -1,4 +1,4 @@
-##Roadmap
+# Roadmap
 
 ### Future Expansions and Iterations
 - integrate personal photos for profile image
